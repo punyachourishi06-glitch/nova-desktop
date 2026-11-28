@@ -1,2 +1,7 @@
-# NOVA Desktop startup
+#!/bin/sh
+
+# NOVA Desktop background
 swaybg -c "#0b0b16" &
+
+# NOVA custom panel
+python3 /usr/share/nova-panel/nova-panel.py &

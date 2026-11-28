@@ -1,0 +1,9 @@
+show=drun
+width=550
+height=400
+location=center
+allow_images=true
+allow_markup=true
+insensitive=true
+prompt=NOVA Search...
+term=foot
