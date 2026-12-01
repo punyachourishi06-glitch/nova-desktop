@@ -3,3 +3,13 @@
 *.log
 __pycache__/
 *.pyc
+
+# Debian Live Build generated artifacts
+/binary/
+/chroot/
+/cache/
+/binary.*
+/chroot.*
+/nova-desktop-amd64.contents
+/nova-desktop-amd64.files
+/nova-desktop-amd64.packages
